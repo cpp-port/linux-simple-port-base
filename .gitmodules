@@ -1,0 +1,8 @@
+[submodule "stb"]
+	path = stb
+	url = ../stb
+	branch = main
+[submodule "unac"]
+	path = unac
+	url = ../unac
+	branch = main
